@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>OpenContent eZFlip Extension</name>
-        <version>1.0</version>
+        <version>3.2</version>
+        <status>community</status>
         <copyright>Copyright © 2013 OpenContent</copyright>
         <license>GNU General Public License v2.0</license>
         <software>

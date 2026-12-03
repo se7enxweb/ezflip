@@ -22,3 +22,5 @@ If the current node has an ezbinarytype attribute and hit content is a pdf file,
 ### Warning
 This extension uses an old Open Source version of third part software [MegaZine3](http://www.megazine3.de/demo_packages.html) (version 1.38):
 keep in mind that there will be no bug fixes, enhancements or faq any longer.
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
